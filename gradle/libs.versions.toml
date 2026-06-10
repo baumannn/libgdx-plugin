@@ -1,0 +1,26 @@
+[versions]
+kotlin = "2.4.0"
+
+# desktop
+construo = "2.1.0"
+
+# android
+android-gradle-plugin = "9.0.0"
+
+# ios
+robovm = "2.3.24"
+
+[libraries]
+
+# core
+plugin-kotlin-jvm = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+plugin-kotlin-serialization = { module = "org.jetbrains.kotlin:kotlin-serialization", version.ref = "kotlin" }
+
+# desktop
+plugin-construo = { module = "io.github.fourlastor:construo", version.ref = "construo" }
+
+# android
+plugin-android-application = { module = "com.android.tools.build:gradle", version.ref = "android-gradle-plugin" }
+
+# ios
+plugin-robovm = { module = "com.mobidevelop.robovm:robovm-gradle-plugin", version.ref = "robovm" }
